@@ -1,0 +1,669 @@
+<title>Hopewell Creative Media</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Creative Media and Tech Literacy at Hopewell School: seven specialist environments, five pathways and recognised qualification outcomes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Gochi+Hand&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+/* Layout: one 1160px column of full-width tinted bands; Desktop 3 palette with offset pastel shadows */
+:root{
+  --blue:#1a8fe3; --grey:#3d3d3d; --ink:#1f1f1f; --muted:#4a5a50; --deepgreen:#08471e; --green-dk:#087830;
+  --green:#9bcb5f; --teal:#0a8c9a; --yellow:#fdb813; --mint:#7ed9b5; --orange:#ff6b00;
+  --sh-green:#c9e3a6; --sh-teal:#79c4cc; --sh-yellow:#fbdc86; --sh-mint:#bdebd8; --sh-orange:#f6b27f;
+  --sky:#e9f6fb; --sky2:#e6f5fb; --ice:#f6fbfe; --mintbg:#f2f8f4; --cream:#fff8e6; --white:#fff; --quote:#f6cf14;
+  --h:"Fjalla One","Oswald","Arial Narrow",sans-serif; --sub:"Gochi Hand","Comic Sans MS",cursive; --body:"Patrick Hand","Comic Sans MS",cursive;
+  --wrap:1160px; --gut:60px; color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--body);font-size:20px;line-height:1.4;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+.wrap{max-width:calc(var(--wrap) + var(--gut)*2);margin:0 auto;padding-inline:var(--gut)}
+section{position:relative}
+h1,h2,h3{margin:0;font-weight:400}
+.h2{font-family:var(--h);font-size:clamp(36px,4.2vw,48px);line-height:1.12;color:var(--blue);text-wrap:balance}
+.h2 .g{color:var(--grey)}
+.sub{font-family:var(--sub);font-weight:400}
+.lede{color:var(--ink);font-size:18px;line-height:1.45;margin:0}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border-radius:999px;background:var(--yellow);border:2.5px solid #111;color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:2.5px solid #111;border-radius:999px;padding:12px 26px;font-family:var(--body);font-size:20px;text-decoration:none;background:var(--yellow);color:var(--ink);box-shadow:4px 4px 0 #111;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #111}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #111}
+.split-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:70px;align-items:end;margin-bottom:44px}
+.split-head .h2{margin-top:20px}
+.card-sh{box-shadow:12px 12px 0 var(--shc)}
+
+/* header */
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#fff;box-shadow:0 10px 30px -18px rgba(0,0,0,.25);transition:transform .35s ease}
+.site-header.hide{transform:translateY(-100%)}
+.nav{height:80px;display:flex;align-items:center;justify-content:space-between}
+.nav img{height:48px;width:auto}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0}
+.nav a{text-decoration:none;color:var(--green-dk);font-size:17px;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px}
+.nav a:hover{color:var(--blue)}
+.nav a.active{color:#e05a1a}
+.burger{display:none;border:2.5px solid #111;background:var(--yellow);border-radius:999px;padding:8px;line-height:0}
+.drawer{position:fixed;inset:0;z-index:60;background:#fff;padding:20px;transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;gap:4px}
+.drawer.open{transform:none}
+.drawer .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.drawer a{padding:16px 4px;border-bottom:1px solid #dcebe1;text-decoration:none;color:var(--green-dk);font-size:20px;text-transform:uppercase}
+
+/* hero */
+.hero{min-height:740px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:var(--sky)}
+.hero-bg{position:absolute;inset:0;background:url(assets/img/8a6396aa.jpg) center/cover;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(233,246,251,.97) 0%,rgba(233,246,251,.85) 50%,rgba(233,246,251,.05) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:110px 34px}
+.h1{font-family:var(--h);font-size:clamp(46px,5.4vw,64px);line-height:1.12;margin:22px 0 0;max-width:660px}
+.h1 .line{display:block;overflow:hidden}
+.h1 .line>span{display:inline-block}
+.h1 .b{color:var(--blue)} .h1 .g{color:var(--grey)}
+.hero p.sub-copy{font-size:20px;max-width:560px;margin:24px 0 0}
+.hero-awards{display:flex;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;margin-top:70px;padding-top:22px;border-top:1.5px solid rgba(31,31,31,.35);font-size:17px}
+
+/* film chapters */
+.film{padding-block:110px}
+.film.mint{background:var(--mintbg)} .film.cream{background:var(--cream)}
+.film .split{display:grid;grid-template-columns:600px minmax(0,1fr);gap:56px;align-items:center}
+.film .split.rev{grid-template-columns:minmax(0,1fr) 600px}
+.film .split .h2{margin-top:20px}
+.film .split .lede{margin-top:22px}
+.video{position:relative;border-radius:32px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(10,40,25,.35);background:#0b1f14;aspect-ratio:1160/620;cursor:pointer;isolation:isolate}
+.video.sm{aspect-ratio:600/500}
+.video img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.video:hover img{transform:scale(1.04)}
+.video::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(4,30,15,.7) 100%);pointer-events:none}
+.play{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:999px;background:rgba(255,255,255,.35);display:grid;place-items:center;z-index:2;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.play::before{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(255,255,255,.3);animation:pulse 2.4s ease-out infinite}
+.play b{width:70px;height:70px;border-radius:999px;background:var(--yellow);display:grid;place-items:center;position:relative}
+.video:hover .play{transform:scale(1.08)}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.55);opacity:0}}
+.video .tag{position:absolute;top:22px;left:22px;z-index:2;background:var(--yellow);border-radius:999px;padding:3px 12px;font-size:16px}
+.video .cap{position:absolute;left:26px;bottom:22px;right:190px;z-index:2;color:#fff;font-size:19px}
+.video .watch{position:absolute;right:22px;bottom:20px;z-index:2;background:rgba(17,24,20,.85);color:#fff;border-radius:999px;padding:6px 16px;font-size:16px}
+.steps{list-style:none;padding:0;margin:26px 0 0}
+.steps li{display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #d6e8dc;font-size:19px}
+.steps li:first-child{border-top:0}
+.steps .n{width:36px;height:36px;flex:none;border-radius:999px;background:var(--green-dk);color:#fff;display:grid;place-items:center;font-family:var(--h);font-size:14px}
+.engage{margin-top:26px;display:flex;gap:16px;align-items:center;padding:18px 22px 18px 18px;border-radius:24px;background:linear-gradient(90deg,#fff3c4,#ffe28a)}
+.engage small{display:block;font-size:15px;letter-spacing:.06em;color:#7a5200}
+.engage strong{display:block;font-family:var(--sub);font-weight:400;font-size:24px;line-height:1.2}
+.engage span{font-size:16px;color:#5b4510}
+.link{display:inline-block;margin-top:18px;color:var(--green-dk);font-size:18px;text-decoration:underline;text-underline-offset:4px}
+.journey{display:flex;align-items:center;gap:10px;margin-top:26px}
+.journey .st{flex:1;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 8px 20px -10px rgba(8,50,25,.25)}
+.journey .st small{display:block;font-size:15px;color:var(--green-dk)}
+.journey .st b{font-family:var(--sub);font-weight:400;font-size:20px}
+.frame{border-radius:40px;overflow:hidden;position:relative;color:#fff;text-align:center;padding:96px 72px 72px;box-shadow:0 40px 80px -30px rgba(8,50,25,.45);cursor:pointer;isolation:isolate}
+.frame>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.frame::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,23,12,.35),rgba(4,23,12,.85))}
+.frame h2{font-family:var(--h);font-size:clamp(48px,6vw,64px);margin-top:18px;color:#fff}
+.frame h2 .y{color:var(--yellow)}
+.frame p{max-width:620px;margin:14px auto 0;font-size:20px}
+.frame .play{position:relative;left:auto;top:auto;margin:26px auto 0}
+.frame .watchpill{display:inline-block;margin-top:22px;background:#fff;color:var(--ink);border-radius:999px;padding:8px 20px;font-size:18px}
+
+/* quote */
+.quote{padding-block:80px}
+.qcard{position:relative;background:var(--quote);border-radius:40px;padding:56px 50px;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:40px;align-items:center;overflow:hidden;margin:0}
+.qmark{position:absolute;font-family:Georgia,serif;font-size:400px;line-height:1;color:#ffe267;pointer-events:none}
+.qm1{left:30px;top:30px}.qm2{left:470px;top:250px}
+.qicon{width:84px;height:84px;border-radius:20px;background:#fff;display:grid;place-items:center;position:relative;box-shadow:0 10px 30px -10px rgba(0,0,0,.25)}
+.qicon img{width:60px}
+.qcard blockquote{position:relative;margin:26px 0 0;font-family:var(--sub);font-size:clamp(32px,3.6vw,46px);line-height:1.18;color:#0a4720}
+.qcard cite{position:relative;display:block;margin-top:22px;font-style:normal;font-size:17px}
+.qcard cite b{display:block;font-weight:400;color:#0a4720}
+.portrait{position:relative;width:420px;aspect-ratio:1;border-radius:999px;background:#ffe267;padding:18px}
+.portrait img{width:100%;height:100%;object-fit:cover;border-radius:999px}
+
+/* personalised learning */
+.process{background:var(--ice);padding-block:90px}
+.process .h2{text-align:center}
+.pcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px}
+.pc{border-radius:26px;padding:26px 24px 30px;box-shadow:12px 12px 0 var(--shc)}
+.pc i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#fff;border:2px solid #111;font-style:normal;margin-bottom:18px}
+.pc p{margin:0;font-size:20px}
+
+/* studios */
+.studios{background:var(--sky);padding-block:100px}
+.center{text-align:center}
+.center .lede{max-width:640px;margin:16px auto 0}
+.st-list{list-style:none;margin:64px 0 0;padding:0;display:flex;flex-direction:column;gap:80px}
+.st-row{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:56px;align-items:center}
+.st-row:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,560px)}
+.st-row:nth-child(even) figure{order:2}
+.st-row figure{margin:0;position:relative}
+.st-row .ph{border-radius:28px;overflow:hidden;aspect-ratio:560/420;border:3px solid #111;box-shadow:12px 12px 0 var(--shc)}
+.st-row .ph img{width:100%;height:112%;object-fit:cover}
+.st-row .num{position:absolute;top:-16px;left:-14px;width:58px;height:58px;border-radius:999px;background:var(--yellow);border:3px solid #111;display:grid;place-items:center;font-family:var(--h);font-size:20px;z-index:2}
+.st-row:nth-child(even) .num{left:auto;right:-14px}
+.st-row h3{font-family:var(--sub);font-size:36px;line-height:1.15;color:var(--deepgreen)}
+.st-row p{font-size:19px;margin:14px 0 22px}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:80px}
+.tools>div{border-radius:28px;padding:26px 30px;border:2.5px solid #111}
+.tools h4{margin:0 0 14px;font-family:var(--sub);font-weight:400;font-size:26px}
+.tools ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.tools li{border-radius:999px;padding:4px 14px;font-size:17px;border:1.5px solid currentColor}
+.tools .sw{background:#fff}.tools .ai{background:var(--green-dk);color:#fff}.tools .ai h4{color:var(--yellow)}
+
+/* pathways */
+.pathways{background:var(--sky2);padding-block:100px}
+.pathways .h2{text-align:center}
+.tabs{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:40px}
+.tab{display:inline-flex;align-items:center;gap:10px;border:2.5px solid #111;background:#fff;color:var(--ink);border-radius:999px;padding:10px 22px;font-size:19px;transition:background .25s,color .25s,transform .2s}
+.tab i{width:10px;height:10px;border-radius:99px;background:var(--c)}
+.tab:hover{transform:translateY(-2px)}
+.tab[aria-selected="true"]{background:var(--green-dk);color:#fff}
+.board{margin-top:56px}
+.board[hidden]{display:none!important}
+.board h3{font-family:var(--h);font-size:clamp(34px,4.4vw,52px);line-height:1.1;text-align:center;color:var(--blue)}
+.board h3 span{color:var(--grey)}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px;margin-top:36px}
+.ill{display:flex;flex-direction:column;align-items:center;gap:14px}
+.ring{width:184px;max-width:100%;aspect-ratio:1;border-radius:999px;border:3px solid #111;background:#fff;padding:7px}
+.ring img{width:100%;height:100%;object-fit:cover;border-radius:999px}
+.band{position:relative;height:72px;margin:0}
+.band .hatch{position:absolute;left:0;right:0;top:21px;height:30px;border:2px solid #111;background:#fff repeating-linear-gradient(-45deg,transparent 0 6px,#111 6px 7.4px)}
+.band .discs{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px;align-items:center;justify-items:center}
+.disc{width:64px;height:64px;border-radius:999px;border:3px solid #111;display:grid;place-items:center;font-family:var(--h);font-size:30px;background:var(--bg);color:var(--fg)}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px;margin-top:22px;align-items:stretch}
+.nc{border-radius:26px;padding:22px 18px 24px;background:var(--bg);color:var(--fg);box-shadow:9px 9px 0 var(--shc);display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.35}
+.nc .mimg{display:none}
+.nc h4{margin:0;font-family:var(--sub);font-weight:400;font-size:26px;line-height:1.1;text-align:center}
+.nc p{margin:0}
+.nc .lbl{text-decoration:underline;opacity:.85}
+.nc ul{list-style:none;margin:0;padding:0}
+.pfoot{margin:48px 0 0;text-align:center;font-size:16px;color:var(--muted)}
+
+/* outcomes */
+.outcomes{padding-block:100px}
+.oc-row{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:24px}
+.chart{background:#f7fbf8;border:1.5px solid #e1efe6;border-radius:32px;padding:34px 38px 30px}
+.chart-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.chart-head h3{font-family:var(--sub);font-size:26px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:99px;margin-right:6px}
+.bars{display:flex;gap:24px;align-items:flex-end;height:330px;margin-top:26px}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;height:100%;justify-content:flex-end}
+.bar .t{font-family:var(--h);font-size:24px}
+.bar.hi .t{font-size:32px;color:var(--green-dk)}
+.bar .stack{width:100%;display:flex;flex-direction:column;gap:3px;border-radius:12px 12px 4px 4px;overflow:hidden;transform-origin:bottom}
+.bar .y{font-size:15px}
+.bar.hi .y{color:var(--green-dk)}
+.stats{display:flex;flex-direction:column;gap:16px}
+.stat{flex:1;border-radius:28px;padding:22px 28px;display:flex;flex-direction:column;justify-content:center}
+.stat b{font-family:var(--h);font-weight:400;font-size:56px;line-height:1}
+.stat span{font-size:17px;margin-top:6px}
+.stat.g{background:linear-gradient(90deg,#0a8a39,#08471e);color:#fff}
+.stat.y{background:#fff6da}
+.stat.m{background:var(--mintbg)}.stat.m b{color:var(--green-dk)}
+.stairs{display:flex;gap:16px;align-items:flex-end;margin-top:20px}
+.stair{flex:1;border-radius:24px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;transform-origin:bottom}
+.stair small{font-size:14px;letter-spacing:.08em}
+.stair .nm{font-family:var(--sub);font-size:28px;line-height:1.1}
+.stair .nm em{font-family:var(--body);font-style:normal;font-size:16px;margin-left:8px}
+.stair p{margin:4px 0 0;font-size:16px}
+
+/* awards timeline */
+.awards{background:var(--ice);padding-block:100px}
+.awards .h2{text-align:center}
+.tl{position:relative;max-width:1000px;margin:56px auto 0;display:flex;flex-direction:column;gap:20px}
+.tl::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:#111;border-radius:4px}
+.ti{position:relative;width:calc(50% - 40px);border-radius:28px;padding:26px 28px 30px;background:var(--bg);color:var(--fg);box-shadow:12px 12px 0 var(--shc)}
+.ti:nth-child(even){margin-left:auto}
+.ti::after{content:"";position:absolute;top:24px;right:-54px;width:22px;height:22px;border-radius:99px;background:var(--yellow);border:3px solid #111}
+.ti:nth-child(even)::after{right:auto;left:-54px}
+.ti .yr{display:inline-block;background:#fff;color:var(--ink);border:2px solid #111;border-radius:999px;padding:1px 12px;font-size:15px}
+.ti h3{font-family:var(--sub);font-size:26px;line-height:1.15;margin-top:12px}
+.ti p{margin:10px 0 0;font-size:18px}
+
+/* footer */
+footer{background:#08471e;color:#e9f3ec;font-size:18px}
+footer .top{display:flex;justify-content:space-between;gap:40px;padding-block:56px 36px;border-bottom:1px solid rgba(255,255,255,.14)}
+footer .brand{display:flex;gap:20px;align-items:center}
+footer .brand img{height:48px;width:auto}
+.ofsted{display:flex;gap:10px;align-items:center;background:#fff;color:var(--deepgreen);border-radius:12px;padding:8px 14px;font-size:16px;line-height:1.2}
+footer .about{max-width:520px;margin:0;color:#d7e8dc}
+footer .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;padding-block:38px;border-bottom:1px solid rgba(255,255,255,.14)}
+footer h4{margin:0 0 16px;font-family:var(--sub);font-weight:400;font-size:24px;color:#fff}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+footer li{display:flex;gap:12px;align-items:flex-start;color:#d7e8dc}
+footer li svg{flex:none;margin-top:4px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--yellow)}
+footer .bottom{display:flex;justify-content:space-between;align-items:center;padding-block:22px;font-size:17px}
+footer .bottom span{display:flex;align-items:center;gap:8px}
+footer .bottom img{height:22px;width:auto}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(3,20,10,.82);backdrop-filter:blur(6px);display:grid;place-items:center;padding:24px}
+.lb[hidden]{display:none!important}
+.lb figure{margin:0;max-width:1000px;width:100%;border-radius:24px;overflow:hidden;background:#000;position:relative}
+.lb figure img{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.55}
+.lb figcaption{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#fff;padding:24px}
+.lb figcaption b{font-family:var(--sub);font-weight:400;font-size:30px}
+.lb .x{position:absolute;top:20px;right:20px;width:48px;height:48px;border-radius:999px;border:2.5px solid #111;background:var(--yellow);display:grid;place-items:center}
+
+@media (max-width:1080px){
+  :root{--gut:32px}
+  .nav ul{display:none}.burger{display:block}
+  .split-head{grid-template-columns:1fr;gap:18px}
+  .film .split,.film .split.rev{grid-template-columns:1fr;gap:36px}
+  .film .split.rev>.video{order:-1}
+  .qcard{grid-template-columns:1fr}.portrait{width:min(360px,100%);margin:0 auto}.qm2{display:none}
+  .st-row,.st-row:nth-child(even){grid-template-columns:1fr;gap:26px}.st-row:nth-child(even) figure{order:0}
+  .oc-row{grid-template-columns:1fr}.stats{flex-direction:row}
+  footer .cols{grid-template-columns:1fr 1fr}footer .top{flex-direction:column}
+  /* pathway boards become a swipe row of cards with the illustration inside each card */
+  .board .ills,.board .band{display:none}
+  .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(var(--gut)*-1);padding:6px var(--gut) 18px;scrollbar-width:none}
+  .cards::-webkit-scrollbar{display:none}
+  .nc{flex:0 0 260px;scroll-snap-align:start}
+  .nc .mimg{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .nc .mimg .ring{width:150px}
+  .nc .mimg b{font-family:var(--h);font-weight:400;font-size:18px}
+}
+@media (max-width:640px){
+  :root{--gut:20px}
+  body{font-size:18px}
+  .hero{min-height:0}.hero .wrap{padding-block:72px 28px}.hero::before{background:rgba(233,246,251,.86)}
+  .hero-awards{flex-direction:column;gap:8px;margin-top:40px}
+  .film{padding-block:64px}
+  .video,.video.sm{aspect-ratio:335/210}.video .cap{right:20px;bottom:14px;font-size:15px}.video .watch{display:none}
+  .play{width:72px;height:72px;margin:-36px 0 0 -36px}.play b{width:54px;height:54px}
+  .steps li{font-size:17px}
+  .journey{flex-direction:column;align-items:stretch}.journey svg{transform:rotate(90deg);align-self:center}
+  .frame{padding:56px 22px 40px;border-radius:28px}
+  .quote{padding-block:56px}.qcard{padding:34px 22px;border-radius:28px}
+  .process,.studios,.pathways,.outcomes,.awards{padding-block:64px}
+  .pcards{grid-template-columns:1fr}
+  .st-list{gap:56px}.st-row h3{font-size:28px}
+  .tools{grid-template-columns:1fr}
+  .tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:calc(var(--gut)*-1);padding:4px var(--gut) 10px;scrollbar-width:none}
+  .tab{flex:none;font-size:17px;padding:8px 16px}
+  .board h3{text-align:left}
+  .chart{padding:22px 18px}.bars{gap:10px;height:260px}
+  .stats{flex-direction:column}
+  .stairs{flex-direction:column;align-items:stretch}.stair{height:auto!important}
+  .tl::before{left:12px}
+  .ti,.ti:nth-child(even){width:auto;margin-left:40px}
+  .ti::after,.ti:nth-child(even)::after{left:-39px;right:auto}
+  footer .cols{grid-template-columns:1fr}footer .bottom{flex-direction:column;gap:12px;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a href="#top" aria-label="Hopewell School home"><img src="assets/img/046fa181.png" alt="Hopewell School" width="214" height="48"></a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#top">Home</a></li><li><a href="#top">About ▾</a></li><li><a href="#top">Curriculum ▾</a></li>
+      <li><a href="#top" class="active" aria-current="page">Creative Media</a></li><li><a href="#top">Therapy</a></li><li><a href="#top">Admission &amp; Programs ▾</a></li>
+    </ul></nav>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" stroke="#1F1F1F" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="top"><img src="assets/img/046fa181.png" alt="Hopewell School" style="height:34px;width:auto"><button class="burger" style="display:block" data-close aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="#1F1F1F" stroke-width="2.2" stroke-linecap="round"/></svg></button></div>
+  <a href="#top">Home</a><a href="#top">About</a><a href="#top">Curriculum</a><a href="#top" style="color:#e05a1a">Creative Media</a><a href="#top">Therapy</a><a href="#top">Admission &amp; Programs</a>
+</div>
+
+<main>
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="pill hx">Creative Media and Technology</span>
+    <h1 class="h1"><span class="line"><span class="b">Seven specialist environments.</span></span><span class="line"><span class="g">Real technology. Real outcomes.</span></span></h1>
+    <p class="sub-copy hx">At Hopewell, pupils work with professional equipment, industry-standard software and specialist creative spaces.</p>
+    <div class="hero-awards hx">
+      <div>Pearson National Teaching Awards Silver Winner 2026</div><div>IFIP Global Inclusion Award 2025</div><div>BRILLIANT Awards Winner 2026</div><div>National Schools Awards Finalist 2026</div>
+    </div>
+  </div>
+</section>
+
+<section class="film" id="film-1">
+  <div class="wrap">
+    <div class="split-head">
+      <div class="rv"><span class="pill">Creative Media at Hopewell</span><h2 class="h2">Step inside Creative Media <span class="g">and Tech Literacy.</span></h2></div>
+      <p class="lede rv">An introduction to the provision, its facilities and the educational vision behind Creative Media and Tech Literacy.</p>
+    </div>
+    <div class="video rv" data-video="Creative Media and Tech Literacy Tour" data-poster="assets/img/17a25be7.jpg" tabindex="0" role="button" aria-label="Play: Creative Media and Tech Literacy Tour">
+      <img src="assets/img/17a25be7.jpg" alt="Ade Ikoli presenting the Creative Media tour" loading="lazy">
+      <span class="tag">Tour</span>
+      <span class="play" aria-hidden="true"><b><svg width="24" height="24" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#1f1f1f"/></svg></b></span>
+      <span class="cap">Creative Media and Tech Literacy Tour</span><span class="watch">Watch the film</span>
+    </div>
+  </div>
+</section>
+
+<section class="film mint">
+  <div class="wrap split">
+    <div class="video sm rv" data-video="How Creative Media Works" data-poster="assets/img/fd69f64f.jpg" tabindex="0" role="button" aria-label="Play: How Creative Media Works">
+      <img src="assets/img/fd69f64f.jpg" alt="How Creative Media Works film poster" loading="lazy">
+      <span class="play" aria-hidden="true"><b><svg width="22" height="22" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#1f1f1f"/></svg></b></span>
+      <span class="cap">How Creative Media Works</span><span class="watch">Watch the film</span>
+    </div>
+    <div class="rv">
+      <span class="pill">Teaching and Learning</span>
+      <h2 class="h2">How Creative Media <span class="g">works.</span></h2>
+      <p class="lede">Our teaching and learning approach: how students develop ideas, use technology, create projects and build skills and evidence towards qualifications.</p>
+      <ol class="steps"><li><span class="n">01</span>Develop ideas</li><li><span class="n">02</span>Use technology</li><li><span class="n">03</span>Create projects</li><li><span class="n">04</span>Build skills and evidence towards qualifications</li></ol>
+    </div>
+  </div>
+</section>
+
+<section class="film">
+  <div class="wrap split rev">
+    <div class="rv">
+      <span class="pill">Hall of Fame Case Studies</span>
+      <h2 class="h2">Ben Maroni:<br><span class="g">Hall of Fame.</span></h2>
+      <p class="lede">A student journey demonstrating how creative technology, personalised learning and Arts Award supported Ben's development, achievements and progression.</p>
+      <div class="engage">
+        <svg width="54" height="54" viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id="eg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE28A"/><stop offset="1" stop-color="#E0A21B"/></linearGradient></defs><circle cx="28" cy="28" r="28" fill="url(#eg)"/><circle cx="28" cy="28" r="21" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/><path d="M28 17l3.2 7.2 7.8.8-5.9 5.2 1.7 7.8-6.8-4-6.8 4 1.7-7.8L17 25l7.8-.8z" fill="#fff"/></svg>
+        <div><small>2025 NATIONAL ENGAGE AWARDS</small><strong>Engage Award winner</strong><span>For his Arts Award virtual reality exhibition project.</span></div>
+      </div>
+      <a class="link" href="https://blog.artsaward.org.uk/arts-award-supporting-career-progression" target="_blank" rel="noopener">Read the published case study ↗</a>
+    </div>
+    <div class="video sm rv" data-video="Ben Maroni – Hall of Fame Case Study" data-poster="assets/img/eab56add.jpg" tabindex="0" role="button" aria-label="Play: Ben Maroni – Hall of Fame Case Study">
+      <img src="assets/img/eab56add.jpg" alt="Ben Maroni holding a vintage film camera" loading="lazy">
+      <span class="play" aria-hidden="true"><b><svg width="22" height="22" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#1f1f1f"/></svg></b></span>
+      <span class="cap">Ben Maroni – Hall of Fame Case Study</span><span class="watch">Watch the film</span>
+    </div>
+  </div>
+</section>
+
+<section class="film cream">
+  <div class="wrap">
+    <div class="split-head">
+      <div class="rv"><span class="pill">Whole-school achievements</span><h2 class="h2">Thames Freeport Smart City <span class="g">winning video.</span></h2></div>
+      <div class="rv"><p class="lede">Students applying digital creativity, AI, research, design and problem-solving to a real-world challenge: ideas for the future of their communities.</p><a class="link" href="https://thamesfreeport.com/smart-city-schools-competition/" target="_blank" rel="noopener">Official competition information ↗</a></div>
+    </div>
+    <div class="video rv" style="aspect-ratio:1160/714" data-video="Thames Freeport – Smart City Schools Competition" data-poster="assets/img/dab50b80.jpg" tabindex="0" role="button" aria-label="Play: Thames Freeport – Smart City Schools Competition">
+      <img src="assets/img/dab50b80.jpg" alt="Thames Freeport Smart City Schools Competition title card" loading="lazy">
+      <span class="play" aria-hidden="true"><b><svg width="24" height="24" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#1f1f1f"/></svg></b></span>
+      <span class="cap">Thames Freeport – Smart City Schools Competition</span><span class="watch">Watch the film</span>
+    </div>
+  </div>
+</section>
+
+<section class="film mint">
+  <div class="wrap split">
+    <div class="video sm rv" data-video="Karting with Names – Go-Kart Project" data-poster="assets/img/260d3ccf.jpg" tabindex="0" role="button" aria-label="Play: Karting with Names – Go-Kart Project">
+      <img src="assets/img/260d3ccf.jpg" alt="Go-kart project design poster" loading="lazy">
+      <span class="play" aria-hidden="true"><b><svg width="22" height="22" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#1f1f1f"/></svg></b></span>
+      <span class="cap">Karting with Names – Go-Kart Project</span><span class="watch">Watch the film</span>
+    </div>
+    <div class="rv">
+      <span class="pill">Go-Kart Project</span>
+      <h2 class="h2">From digital design<br><span class="g">to a real go-kart.</span></h2>
+      <p class="lede">The journey from digital design and immersive technologies through to the physical development and construction of a go-kart, connecting creative technology with engineering and practical learning.</p>
+      <div class="journey">
+        <div class="st"><small>Stage 1</small><b>Digital design</b></div>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="#087830" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="st"><small>Stage 2</small><b>Immersive tech</b></div>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="#087830" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="st"><small>Stage 3</small><b>Physical build</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="film" style="padding-top:20px">
+  <div class="wrap">
+    <div class="frame rv" data-video="Frame Your Future (Full Version)" data-poster="assets/img/940e58a8.jpg" tabindex="0" role="button" aria-label="Play: Frame Your Future (Full Version)">
+      <img src="assets/img/940e58a8.jpg" alt="" loading="lazy">
+      <span class="pill">Full version of Hopewell school</span>
+      <h2>Frame your <span class="y">future.</span></h2>
+      <p>The wider opportunities, aspirations and future pathways we want to create for our students.</p>
+      <span class="play" aria-hidden="true"><b><svg width="26" height="26" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#1f1f1f"/></svg></b></span>
+      <br><span class="watchpill">Watch: Frame Your Future (Full Version)</span>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap">
+    <figure class="qcard rv">
+      <span class="qmark qm1" aria-hidden="true">“</span><span class="qmark qm2" aria-hidden="true">”</span>
+      <div>
+        <div class="qicon"><img src="assets/img/d1cd9c51.png" alt=""></div>
+        <blockquote>Technology is not the opposite of art. It is a new brush, a new stage, a new voice.</blockquote>
+        <cite><b>Ade Ikoli</b>Head of Creative Media and Creative Technologies, Hopewell School</cite>
+      </div>
+      <div class="portrait"><img src="assets/img/c35a380d.jpg" alt="Ade Ikoli" loading="lazy"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <h2 class="h2 rv">Personalised learning</h2>
+    <div class="pcards">
+      <div class="pc rv" style="background:var(--green);--shc:var(--sh-green)"><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="#111" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="4" stroke="#111" stroke-width="2" fill="none"/></svg></i><p>Projects and briefs matched to interests and strengths.</p></div>
+      <div class="pc rv" style="background:var(--yellow);--shc:var(--sh-yellow)"><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 12a8 7 0 1116 0 8 7 0 01-10 6.7L5 20l1.3-3.5A6.8 6.8 0 014 12z" stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round"/></svg></i><p>Step-by-step scaffolds, 1-to-1 coaching and clear success criteria.</p></div>
+      <div class="pc rv" style="background:var(--orange);--shc:var(--sh-orange)"><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M8 4v16M8 4L4 8M8 4l4 4M16 20V4M16 20l-4-4M16 20l4-4" stroke="#111" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></i><p>Stretch and support so everyone progresses from their starting point.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="studios" id="studios">
+  <div class="wrap">
+    <div class="center rv"><span class="pill">Seven specialist environments</span><h2 class="h2" style="margin-top:20px">Professional-grade technology <span class="g">in every space.</span></h2><p class="lede">Every environment is built around a real creative discipline and every tool in it has a specific educational purpose.</p></div>
+    <ol class="st-list" id="studio-list"></ol>
+    <div class="tools rv">
+      <div class="sw"><h4>Software in use</h4><ul><li>Adobe Creative Cloud</li><li>Adobe Photoshop</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li><li>Adobe Illustrator</li><li>Adobe Audition</li></ul></div>
+      <div class="ai"><h4>AI and emerging tools</h4><ul><li>Adobe Firefly</li><li>Adobe Express</li><li>Pika AI</li><li>SketchUp</li><li>Wix Studio</li><li>AR apps</li><li>360 environments</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="pathways" id="pathways">
+  <div class="wrap">
+    <div class="center rv"><span class="pill">Creative Media Pathways</span><h2 class="h2" style="margin-top:20px">Five pathways. <span class="g">One set of outcomes.</span></h2><p class="lede">Each pathway takes a pupil from their first interest through to a qualification, a next step and a career route.</p></div>
+    <div class="tabs" role="tablist" aria-label="Pathways" id="tabs"></div>
+    <div id="boards"></div>
+    <p class="pfoot">© Creative Media Pathways — Written and Developed by Ade Ikoli</p>
+  </div>
+</section>
+
+<section class="outcomes">
+  <div class="wrap">
+    <div class="split-head">
+      <div class="rv"><span class="pill">Why we are unique</span><h2 class="h2">Achievements and Qualification <span class="g">Outcomes</span></h2></div>
+      <p class="lede rv">Students progress from introductory creative experiences through to Level 3. Hopewell is a Trinity College London Arts Award Champion Centre, recognised in 2024, 2025 and 2026.</p>
+    </div>
+    <div class="oc-row">
+      <div class="chart rv">
+        <div class="chart-head"><h3>Achievements by year, 2021–2026</h3>
+          <div class="legend"><span><i style="background:#9fd8b4"></i>Explore</span><span><i style="background:#c9853a"></i>Bronze</span><span><i style="background:#a9b4b0"></i>Level 2</span><span><i style="background:#f5c842"></i>Level 3</span></div></div>
+        <div class="bars" id="bars" role="img" aria-label="Achievements by year: 2021 12, 2022 17, 2023 30, 2024 11, 2025 12, 2026 41"></div>
+      </div>
+      <div class="stats">
+        <div class="stat g rv"><b data-count="123">123</b><span>qualification achievements, 2021–2026</span></div>
+        <div class="stat y rv"><b data-count="41">41</b><span>submissions in 2026</span></div>
+        <div class="stat m rv"><b data-count="100" data-suffix="%">100%</b><span>pass rate in 2026</span></div>
+      </div>
+    </div>
+    <h3 class="sub rv" style="margin:60px 0 0;font-size:26px">The progression pathway</h3>
+    <div class="stairs" id="stairs">
+      <div class="stair" style="height:150px;background:linear-gradient(180deg,#9fd8b4,#c8e9d3)"><small>STEP 1</small><div class="nm">Explore<em>17 achieved</em></div><p>Introductory creative experiences</p></div>
+      <div class="stair" style="height:200px;background:linear-gradient(180deg,#c9853a,#e3b98d)"><small>STEP 2</small><div class="nm">Bronze<em>57 achieved</em></div><p>Level 1 qualification</p></div>
+      <div class="stair" style="height:250px;background:linear-gradient(180deg,#a9b4b0,#d0d6d3)"><small>STEP 3</small><div class="nm">Level 2<em>17 achieved</em></div><p>Silver: a pupil-led project</p></div>
+      <div class="stair" style="height:300px;background:linear-gradient(180deg,#f5c842,#f8dd8e)"><small>STEP 4</small><div class="nm">Level 3<em>32 achieved</em></div><p>Gold: A level standard, 16 UCAS points</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="awards" id="awards">
+  <div class="wrap">
+    <h2 class="h2 rv">Awards and recognition</h2>
+    <div class="tl">
+      <article class="ti rv" style="--bg:var(--green);--fg:var(--ink);--shc:var(--sh-green)"><span class="yr">2024 to 2026</span><h3>Trinity Champion Centre</h3><p>Hopewell has been awarded Trinity Champion Centre status for 2024, 2025 and 2026.</p></article>
+      <article class="ti rv" style="--bg:var(--teal);--fg:#fff;--shc:var(--sh-teal)"><span class="yr">2025</span><h3>IFIP Global Inclusion Award</h3><p>Recognising the use of technology to advance inclusion.</p></article>
+      <article class="ti rv" style="--bg:var(--yellow);--fg:var(--ink);--shc:var(--sh-yellow)"><span class="yr">2026</span><h3>Pearson National Teaching Awards: Silver Winner</h3><p>Transformational Use of Digital Technology. Top 6 educators in the UK.</p></article>
+      <article class="ti rv" style="--bg:var(--mint);--fg:var(--ink);--shc:var(--sh-mint)"><span class="yr">2026</span><h3>BRILLIANT Awards</h3><p>Winner, STEAM Excellence: Secondary Technology.</p></article>
+      <article class="ti rv" style="--bg:var(--orange);--fg:var(--ink);--shc:var(--sh-orange)"><span class="yr">2026</span><h3>National Schools Awards</h3><p>Finalist, EdTech Innovator of the Year.</p></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><img src="assets/img/b65e3276.png" alt="Hopewell School"><span class="ofsted"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z" stroke="#08471e" stroke-width="2" fill="none"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#08471e" stroke-width="2" fill="none"/></svg>Ofsted<br>Good Provider</span></div>
+      <p class="about">At Hopewell School, we are committed to the holistic development and empowerment of children and young people with EHCPs, those with Social, Emotional, and Mental Health (SEMH) needs, as well as additional learning challenges.</p>
+    </div>
+    <div class="cols" id="fcols"></div>
+    <div class="bottom"><div>Copyright © Ade Ikoli — Creative Media Pathways — Hopewell School</div><span>by <img src="assets/img/68aaf969.png" alt="Kokoodi"></span></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Video">
+  <figure><img id="lb-img" src="assets/img/17a25be7.jpg" alt=""><figcaption><b id="lb-title"></b><span>The film will play here once the final video file is added.</span></figcaption></figure>
+  <button class="x" id="lb-x" aria-label="Close video"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="#1F1F1F" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* studios */
+const SH=['--sh-green','--sh-teal','--sh-yellow','--sh-mint','--sh-orange','--sh-green','--sh-teal'];
+const STUDIOS=[
+ ['cc55f402','Simulation and Haptics','Logitech G923 force-feedback wheels with Thrustmaster flight yoke. Haptic feedback makes braking distances, g-force and reaction time physically felt, applying maths and physics through subjects pupils care about.'],
+ ['74f1bfdd','Gaming, Game Design and E-sports','PS5, Xbox Series X, Switch and Steam Deck alongside Unity, GDevelop, Clickteam Fusion and Scratch. Pupils build games, design loops, write briefs, calculate budgets and test builds. E-sports covers shoutcasting and live broadcast.'],
+ ['05325969','Podcast and Radio Production','Rode Caster Pro II for multi-channel podcast and radio recording with mixing, effects and sound pad triggering. Pupils script, interview, mix and publish. Radio develops structured argument, pacing and live delivery skills.'],
+ ['0145007c','Music Production and DJ','Roland DJ controller with Serato alongside TASCAM Model 2400 24-track desk. Pupils work with BPM analysis, key matching, EQ and compression. Music production covers beat construction, sampling, synthesis and arrangement.'],
+ ['8143f808','Studio Engineering','TASCAM Model 2400 supports 24-track recording with channel EQ, auxiliary sends and stereo mastering. Pupils learn signal flow, gain staging, microphone placement and mixdown technique to a professional standard.'],
+ ['ee181bb1','Film, Television and Photography','Canon 4K cameras, green screen, studio lighting, camera sliders and tripods. Pupils write scripts, direct, operate cameras, manage lighting and edit in post-production. Green screen supports VFX compositing.'],
+ ['8a6396aa','Creative Software and AI','Adobe Creative Cloud, Firefly, Express, Pika AI, SketchUp and Wix Studio. Character design, motion graphics, illustration, web publishing and AI production within a structured responsible-use framework.']];
+$('#studio-list').innerHTML=STUDIOS.map(([img,t,d],i)=>`<li class="st-row"><figure class="rv" style="--shc:var(${SH[i]})"><span class="num">0${i+1}</span><div class="ph"><img src="assets/img/${img}.jpg" alt="${esc(t)} studio" loading="lazy"></div></figure><div class="rv"><h3>${esc(t)}</h3><p>${esc(d)}</p><a class="btn" href="#pathways">Explore the pathways</a></div></li>`).join('');
+
+/* pathways: five cards each, as in the "Creative media next steps" guide */
+const NS='Next step (College / Apprenticeship)';
+const COLS=[['var(--green)','var(--ink)','var(--sh-green)'],['var(--teal)','#fff','var(--sh-teal)'],['var(--yellow)','var(--ink)','var(--sh-yellow)'],['var(--mint)','var(--ink)','var(--sh-mint)'],['var(--orange)','#fff','var(--sh-orange)']];
+const P=[
+ {id:'gaming',name:'Gaming & VR',c:'#2dcc70',cards:[
+  ['ed94c0ca','Game Design','Design gameplay loops, levels, rules, and user experience. Build small prototypes, balance difficulty, and play-test with feedback.',NS,'Games Design (BTEC/UAL)|Games Development (Level 2/3)|Creative Media: Games Pathway','Game Designer|Level Designer|Gameplay Tester'],
+  ['420c9f2b','VR Design','Create immersive scenes and interactions for virtual reality. Explore comfort, interaction, and spatial audio in VR experiences.',NS,'VR/AR (Immersive Tech)|3D Interactive Media|Unity Development for XR','VR Developer|XR Experience Designer|Technical Artist (VR)'],
+  ['7aa9f67d','Game Animation','Animate characters and props, learn keyframes, timing, rigging basics, and export for games.',NS,'Animation (2D/3D)|VFX for Film & Games|Motion Graphics','Animator|Rigging Artist|VFX Artist'],
+  ['5d8dde0e','Game Story Creator','Write quests, characters, and branching choices. Plan narrative arcs and write scripts for in-game dialogue.',NS,'Creative Writing for Games|Narrative Design|English & Media','Narrative Designer|Quest Writer|Script Editor'],
+  ['74d712fb','Esports','Team strategy, roles, scrims, comms, wellness, shoutcasting, overlays, and event/tournament planning with live broadcast skills.',NS,'Esports (BTEC)|Creative Media: Esports Pathway|Live Events & Production','Esports Coach/Player|Shoutcaster/Host|Broadcast/Events Assistant']]},
+ {id:'design',name:'Design & Visual FX',c:'#2abfbf',cards:[
+  ['565e6ee7','3D Modelling','Model props and environments; topology, UVs, and materials for real-time or rendered work.',NS,'3D Design / CAD|Games Art|Product & Industrial Design','3D Modeller|Environment Artist|CAD Technician'],
+  ['41c33f09','Character Design','Concept art, silhouettes, shape language and colour; turnarounds for modelling/animation.',NS,'Concept Art|Animation & VFX|Illustration','Character Artist|Concept Artist|Texture Artist'],
+  ['72e4c671','Architecture & 3D Environments','Design spaces and structures; layout, lighting, and visualisation renders/VR walkthroughs.',NS,'Architecture (Foundation/Access)|3D Visualisation|Built Environment','Architectural Assistant|Visualisation Specialist|Interior Designer'],
+  ['1d665a45','Photography','Manual camera skills, composition, lighting, editing, and storytelling through images.',NS,'Photography|Digital Imaging & Media|Creative Media Production (Photo)','Photographer|Photojournalist|Content Creator'],
+  ['3dee198f','Special Effects for Film (VFX & Practical)','Design and create practical and digital effects: prosthetics, props, blood effects, simulations and prep for compositing.',NS,'VFX for Film & TV|Special Effects & Prosthetics|Modelmaking & Props','VFX Assistant|SFX Technician|Prop Maker']]},
+ {id:'core',name:'Creative Core Skills',c:'#f0c30f',cards:[
+  ['ce7c6323','Storycraft & Creative Writing','Develop strong storytelling skills by writing scripts, dialogue, and game narratives. Learn how to pitch ideas and shape screenplays for film, TV, and digital media.','Next step (College / Uni / Apprenticeship)','Creative Writing|English Literature & Language|Game Narrative Design|Media & Screenwriting','Screenwriter|Game Writer|Script Editor|Storyboard Artist'],
+  ['46a1d81c','Creative Numeracy & Production Finance','Apply maths to real creative projects by calculating budgets, schedules, and marketing costs. Use numeracy skills to plan resources, analyse data, and manage production finance.','Next step','Producing (MFA) – National Film & Television School|Computer Games Production BSc (Hons) – University of Portsmouth','Producer (Film, TV, Games)|Project Coordinator|Marketing Analyst'],
+  ['7d9d6df5','Creative Enterprise & Innovation','Plan and lead creative projects using entrepreneurship, branding, and marketing. Apply maths in costing, profit margins, and financial planning for sustainable creative businesses.','Next step','MA Producing – MetFilm School|BA (Hons) Game Design & Production – Abertay University|Digital Marketing & Entrepreneurship (Degree/Apprenticeship)','Entrepreneur|Creative Producer (Film, TV, Games)|Marketing Specialist|Business Owner|Project Leader'],
+  ['5d96f9fd','Creative Oracy & Communication','Build confidence in public speaking, podcasting, and presenting. Develop skills in debating, storytelling and clear communication for creative industries.','Next step','Performing Arts (College/Uni)|English & Drama (College/Uni)|Broadcast Journalism (Degree/Apprenticeship)','Presenter|Actor|Podcaster|Radio Host|Spoken Word Artist'],
+  ['90038c0b','AI Prompting & Digital Creativity','Use AI tools to generate ideas, images, and scripts through precise prompts. Apply logic and data awareness to storyboard, iterate, and refine creative outputs.','Next step','MSc Artificial Intelligence for the Creative Industries, University of York|BSc (Hons) Interactive Media','Creative Technologist|Digital Content Creator|AI Media Designer|Game Designer']]},
+ {id:'music',name:'Music & Audio',c:'#e8722a',cards:[
+  ['b71c8193','Podcasting','Plan scripts, mic technique, record in studio, edit in a DAW, publish and promote.',NS,'Creative Media Production (Audio)|Radio & Podcast Production|Journalism','Podcast Producer|Audio Editor|Content Producer'],
+  ['fd269eda','Radio Presenting','Present links, cue music, interview skills, live studio operation and compliance.',NS,'Radio Production|Media & Communication|Voice & Presenting','Radio Presenter|Broadcast Assistant|Continuity Announcer'],
+  ['f346d224','Studio Engineering','Signal flow, microphones, mixing, FX, mastering basics and studio etiquette.',NS,'Sound Engineering|Music Technology|Live Sound','Studio Engineer|Sound Designer|Foley Artist'],
+  ['bd4561a4','Music Production','Compose and produce tracks; sampling, synthesis, arrangement, and mixing.',NS,'Music Production|Music Technology|Songwriting & Production','Music Producer|Beatmaker|Mix Engineer'],
+  ['59b21125','Lyric Writing','Writing hooks, rhyme schemes, storytelling, and collaboration with producers.',NS,'Songwriting|Creative Writing|Music Performance','Lyricist|Songwriter/Artist|Creative Copywriter (Music)']]},
+ {id:'film',name:'Film & TV',c:'#0a91df',cards:[
+  ['e4f7da5d','TV Presenting','On-camera confidence, autocue, interviewing, research and scripting for screen.',NS,'Media Production (TV)|Broadcast Journalism|Presenting for Screen','TV Presenter|Researcher|Assistant Producer'],
+  ['0a033f2a','Green Screen & Special Effects','Lighting a screen, keying, tracking, and compositing with plates and CG.',NS,'VFX & Post-Production|Compositing|Digital Film Production','Compositor|VFX Artist|Motion Graphics Designer'],
+  ['79f425d3','Video Editing','Edit footage on the timeline, organise media, mix audio, add titles, colour-correct and export for platforms.',NS,'Post-Production & Editing|Creative Media Production (Film)|Cinematography & Editing','Video Editor|Assistant Editor|Content Editor'],
+  ['d365dc52','Film & Music Video Production','Plan, shoot and edit promos; storyboards, camera operation, and post-production.',NS,'Creative Media Production (Film)|Cinematography|Post-Production & Editing','Videographer|Editor|Producer/Director (Music Video)'],
+  ['41d3777f','4K & 3D Movie Making','Camera & lighting for 4K capture, multi-camera, colour grading, and delivery.',NS,'Film & TV Production|Cinematography (Camera & Lighting)|3D Filmmaking','Camera Operator|Video Editor|Digital Imaging Technician']]}];
+const li=s=>s.split('|').map(x=>`<li>${esc(x)}</li>`).join('');
+const pointer=c=>`<svg width="40" height="44" viewBox="0 0 40 44" aria-hidden="true"><path d="M20 2L38 42H2Z" fill="${c}" stroke="#1f1f1f" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+const SHX=['#c9e3a6','#79c4cc','#fbdc86','#bdebd8','#f6b27f'];
+$('#tabs').innerHTML=P.map((p,i)=>`<button class="tab" role="tab" id="tab-${p.id}" aria-controls="board-${p.id}" aria-selected="${i===0}" tabindex="${i?-1:0}" style="--c:${p.c}"><i></i>${esc(p.name)}</button>`).join('');
+$('#boards').innerHTML=P.map((p,i)=>`<div class="board" role="tabpanel" id="board-${p.id}" aria-labelledby="tab-${p.id}" ${i?'hidden':''}>
+ <h3>Creative media next steps <span>${esc(p.name)}</span></h3>
+ <div class="cols ills" aria-hidden="true">${p.cards.map((c,j)=>`<div class="ill"><div class="ring"><img src="assets/img/${c[0]}.jpg" alt="" loading="lazy"></div>${pointer(SHX[j])}</div>`).join('')}</div>
+ <div class="band" aria-hidden="true"><div class="hatch"></div><div class="discs">${p.cards.map((c,j)=>`<span class="disc" style="--bg:${COLS[j][0]};--fg:${COLS[j][1]}">0${j+1}</span>`).join('')}</div></div>
+ <div class="cards">${p.cards.map(([img,t,d,ns,nx,car],j)=>`<article class="nc" style="--bg:${COLS[j][0]};--fg:${COLS[j][1]};--shc:${COLS[j][2]}">
+   <div class="mimg"><div class="ring"><img src="assets/img/${img}.jpg" alt="${esc(t)} illustration" loading="lazy"></div><b>0${j+1}</b></div>
+   <h4>${esc(t)}</h4><p>${esc(d)}</p><span class="lbl">${esc(ns)}</span><ul>${li(nx)}</ul><span class="lbl">Career</span><ul>${li(car)}</ul></article>`).join('')}</div></div>`).join('');
+
+/* chart */
+const COL={E:'#9fd8b4',B:'#c9853a',L2:'#a9b4b0',L3:'#f5c842'};
+const D=[['2021',{B:12}],['2022',{B:11,L2:5,L3:1}],['2023',{E:6,B:14,L2:7,L3:3}],['2024',{L3:11}],['2025',{L3:12}],['2026',{E:11,B:20,L2:5,L3:5}]];
+$('#bars').innerHTML=D.map(([y,v])=>{const tot=Object.values(v).reduce((a,b)=>a+b,0);
+ return `<div class="bar${y==='2026'?' hi':''}"><span class="t" data-count="${tot}">${tot}</span><div class="stack" style="height:${tot/41*76}%">${['L3','L2','B','E'].filter(k=>v[k]).map(k=>`<i style="flex:${v[k]};background:${COL[k]}"></i>`).join('')}</div><span class="y">${y}</span></div>`;}).join('');
+
+/* footer */
+const ic={go:'<svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke="#FDB813" stroke-width="2" fill="none"/><path d="M10.5 8.5L14 12l-3.5 3.5" stroke="#FDB813" stroke-width="2" fill="none"/></svg>',
+ ph:'<svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" stroke="#FDB813" stroke-width="1.8" fill="none"/></svg>',
+ ml:'<svg width="18" height="18" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#FDB813" stroke-width="1.8" fill="none"/><path d="M3 7l9 6 9-6" stroke="#FDB813" stroke-width="1.8" fill="none"/></svg>',
+ pin:'<svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z" stroke="#FDB813" stroke-width="1.8" fill="none"/><circle cx="12" cy="9" r="2.5" stroke="#FDB813" stroke-width="1.8" fill="none"/></svg>',
+ us:'<svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" stroke="#FDB813" stroke-width="1.8" fill="none"/><path d="M4 21a8 8 0 0116 0" stroke="#FDB813" stroke-width="1.8" fill="none"/></svg>'};
+const tel='<a href="tel:+442085936610">020 8593 6610</a>', addr='Holibrook House Ltd, Jhumat House, 160 London Road, Barking IG11 8BB';
+const FC=[['Quick Links',[['go','<a href="#top">Our School</a>'],['go','<a href="#top">Privacy Policy</a>'],['go','<a href="#top">Policies &amp; Safeguarding</a>'],['go','<a href="#top">Contact Us</a>']]],
+ ['Contact',[['ph',tel],['ml','General enquiries:<br><a href="mailto:admin@hopewellschool.co.uk">admin@hopewellschool.co.uk</a>'],['ml','Safeguarding &amp; urgent:<br><a href="mailto:contact@hopewellschool.co.uk">contact@hopewellschool.co.uk</a>'],['pin','Harmony House, Baden Powell Close, Dagenham, Essex RM9 6XN']]],
+ ['Chair of Governors',[['us','<span style="color:#fff">Matt Miller</span>'],['ph',tel],['ml','<a href="mailto:contact@hopewellschool.co.uk">contact@hopewellschool.co.uk</a>'],['pin',addr]]],
+ ['Proprietor',[['us','<span style="color:#fff">Herman Allen</span>'],['ph',tel],['ml','<a href="mailto:herman.allen@holibrookhouse.co.uk">herman.allen@holibrookhouse.co.uk</a>'],['pin',addr]]]];
+$('#fcols').innerHTML=FC.map(([h,items])=>`<div><h4>${h}</h4><ul>${items.map(([i,t])=>`<li>${ic[i]}<span>${t}</span></li>`).join('')}</ul></div>`).join('');
+
+/* menu + lightbox */
+const dr=$('#drawer'),bt=$('.nav .burger');
+const setMenu=o=>{dr.classList.toggle('open',o);dr.setAttribute('aria-hidden',!o);bt.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';};
+bt.onclick=()=>setMenu(true);$('[data-close]',dr).onclick=()=>setMenu(false);$$('a',dr).forEach(a=>a.onclick=()=>setMenu(false));
+const lb=$('#lb');let lastFocus;
+function openVideo(el){lastFocus=el;$('#lb-img').src=el.dataset.poster;$('#lb-title').textContent=el.dataset.video;lb.hidden=false;$('#lb-x').focus();
+ window.gsap&&!reduce&&gsap.fromTo('#lb figure',{scale:.92,opacity:0},{scale:1,opacity:1,duration:.45,ease:'power3.out'});}
+const closeVideo=()=>{lb.hidden=true;lastFocus&&lastFocus.focus();};
+$$('[data-video]').forEach(el=>{el.addEventListener('click',()=>openVideo(el));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openVideo(el);}});});
+$('#lb-x').onclick=closeVideo;lb.addEventListener('click',e=>{if(e.target===lb)closeVideo();});
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeVideo();setMenu(false);}});
+
+/* pathway tabs: only the chosen pathway is shown */
+const tabs=$$('.tab');
+function showPath(i,focus){tabs.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);t.tabIndex=i===j?0:-1;});
+ $$('.board').forEach((b,j)=>b.hidden=j!==i); if(focus)tabs[i].focus();
+ const b=$$('.board')[i];
+ if(window.gsap&&!reduce){gsap.fromTo($('h3',b),{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'});
+  gsap.fromTo($$('.ring',$('.ills',b)),{scale:.6,opacity:0},{scale:1,opacity:1,duration:.6,stagger:.07,ease:'back.out(1.8)'});
+  gsap.fromTo($$('.disc',b),{scale:0},{scale:1,duration:.5,stagger:.07,delay:.15,ease:'back.out(2.2)'});
+  gsap.fromTo($$('.nc',b),{opacity:0,y:40},{opacity:1,y:0,duration:.6,stagger:.07,delay:.2,ease:'power3.out',clearProps:'transform'});}
+ window.ScrollTrigger&&ScrollTrigger.refresh();}
+tabs.forEach((t,i)=>{t.onclick=()=>showPath(i);t.addEventListener('keydown',e=>{const k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k)showPath((i+k+tabs.length)%tabs.length,true);});});
+
+/* GSAP motion */
+if(window.gsap&&!reduce){
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.timeline({defaults:{ease:'power4.out'}})
+  .from('.hero-bg',{scale:1.15,duration:2.2,ease:'power2.out'},0)
+  .from('.h1 .line>span',{yPercent:110,duration:1.1,stagger:.12},.2)
+  .from('.hero .hx',{y:26,opacity:0,duration:.9,stagger:.1},.4);
+ gsap.to('.hero-bg',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ let lastY=0;ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{const y=s.scroll();$('.site-header').classList.toggle('hide',y>lastY&&y>400);lastY=y;}});
+ // only content below the first screen starts hidden, so the page is complete at rest
+ const below=$$('.rv').filter(el=>el.getBoundingClientRect().top>innerHeight);
+ gsap.set(below,{opacity:0,y:40});
+ ScrollTrigger.batch(below,{start:'top 88%',once:true,onEnter:b=>gsap.to(b,{opacity:1,y:0,duration:1,stagger:.12,ease:'power3.out'})});
+ $$('.video img,.frame>img,.st-row .ph img').forEach(img=>gsap.fromTo(img,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:img.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
+ gsap.from('.steps li',{x:-30,opacity:0,stagger:.1,duration:.7,ease:'power3.out',scrollTrigger:{trigger:'.steps',start:'top 85%'}});
+ gsap.from('.journey>*',{y:24,opacity:0,stagger:.12,duration:.6,ease:'back.out(1.6)',scrollTrigger:{trigger:'.journey',start:'top 88%'}});
+ gsap.to('.qm1',{y:-30,ease:'none',scrollTrigger:{trigger:'.qcard',scrub:true}});gsap.to('.qm2',{y:30,ease:'none',scrollTrigger:{trigger:'.qcard',scrub:true}});
+ gsap.from('.portrait',{scale:.85,rotate:-6,opacity:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'.qcard',start:'top 75%'}});
+ $$('.st-row .num').forEach(n=>gsap.from(n,{scale:0,rotate:-90,duration:.7,ease:'back.out(2)',scrollTrigger:{trigger:n,start:'top 85%'}}));
+ gsap.from('#tabs .tab',{y:20,opacity:0,stagger:.06,duration:.6,ease:'power3.out',scrollTrigger:{trigger:'#tabs',start:'top 88%'}});
+ const b0=$('.board');
+ gsap.from($$('.ring',$('.ills',b0)),{scale:.6,opacity:0,stagger:.08,duration:.7,ease:'back.out(1.8)',scrollTrigger:{trigger:b0,start:'top 80%'}});
+ gsap.from($$('.disc',b0),{scale:0,stagger:.08,duration:.5,ease:'back.out(2.2)',scrollTrigger:{trigger:$('.band',b0),start:'top 88%'}});
+ gsap.from($$('.nc',b0),{y:50,opacity:0,stagger:.08,duration:.8,ease:'power3.out',clearProps:'transform',scrollTrigger:{trigger:$('.cards',b0),start:'top 88%'}});
+ gsap.from('#bars .stack',{scaleY:0,duration:1.2,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'#bars',start:'top 80%'}});
+ $$('[data-count]').forEach(el=>{const end=+el.dataset.count,suf=el.dataset.suffix||'',o={v:0};
+  gsap.to(o,{v:end,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 90%'},onUpdate:()=>el.textContent=Math.round(o.v)+suf});});
+ gsap.from('.stair',{scaleY:0,opacity:0,stagger:.15,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'#stairs',start:'top 85%'}});
+ $$('.ti').forEach((t,i)=>gsap.from(t,{x:i%2?60:-60,duration:.8,ease:'power3.out',scrollTrigger:{trigger:t,start:'top 88%'}}));
+ $$('.btn,.tab').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.15,y:(e.clientY-r.top-r.height/2)*.25,duration:.3});});b.addEventListener('pointerleave',()=>gsap.to(b,{x:0,y:0,duration:.5,ease:'elastic.out(1,.4)'}));});
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
+</script>
